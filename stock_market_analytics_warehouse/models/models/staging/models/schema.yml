@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_prices
+    columns:
+      - name: symbol
+        tests: [not_null]
+      - name: price_date
+        tests: [not_null]
+
+  - name: dim_symbol
+    columns:
+      - name: symbol
+        tests: [not_null, unique]
+
+  - name: dim_date
+    columns:
+      - name: date
+        tests: [not_null, unique]
+
+  - name: fact_stock_prices
+    columns:
+      - name: date
+        tests: [not_null]
+      - name: symbol
+        tests: [not_null]

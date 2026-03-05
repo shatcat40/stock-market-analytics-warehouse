@@ -1,0 +1,249 @@
+[0m13:37:52.267609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA42164E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA425A13A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA42948560>]}
+
+
+============================== 13:37:52.271619 | ce7c1109-d246-474d-8fff-15e407434f99 ==============================
+[0m13:37:52.271619 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:37:52.271619 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init stock_market_analytics_warehouse', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:37:52.288529 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\steph\.dbt
+[0m13:37:52.288529 [debug] [MainThread]: Starter project path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Lib\site-packages\dbt\include\starter_project
+[0m13:37:52.313626 [info ] [MainThread]: 
+Your new dbt project "stock_market_analytics_warehouse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:37:52.313626 [info ] [MainThread]: Setting up your profile.
+[0m13:38:41.589018 [info ] [MainThread]: Profile stock_market_analytics_warehouse written to C:\Users\steph\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m13:38:41.591022 [debug] [MainThread]: Command `dbt init` succeeded at 13:38:41.590019 after 49.48 seconds
+[0m13:38:41.591022 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA42948560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA4423B650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CA442398B0>]}
+[0m13:38:41.591022 [debug] [MainThread]: Flushing usage events
+[0m13:38:42.522542 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:42:15.552568 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205EBA96D80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205EBF4FB30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205EBF4E1B0>]}
+
+
+============================== 13:42:15.568473 | 809c6627-e391-425e-85ef-b54c9aa04bd4 ==============================
+[0m13:42:15.568473 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:42:15.568473 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:42:15.568473 [info ] [MainThread]: dbt version: 1.10.19
+[0m13:42:15.568473 [info ] [MainThread]: python version: 3.12.10
+[0m13:42:15.568473 [info ] [MainThread]: python path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Scripts\python.exe
+[0m13:42:15.568473 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:42:15.600032 [info ] [MainThread]: Using profiles dir at C:\Users\steph\.dbt
+[0m13:42:15.600032 [info ] [MainThread]: Using profiles.yml file at C:\Users\steph\.dbt\profiles.yml
+[0m13:42:15.600032 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml
+[0m13:42:15.600032 [info ] [MainThread]: Configuration:
+[0m13:42:15.600032 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:42:15.600032 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:42:15.600032 [info ] [MainThread]: Required dependencies:
+[0m13:42:15.600032 [debug] [MainThread]: Executing "git --help"
+[0m13:42:15.693612 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:42:15.693612 [debug] [MainThread]: STDERR: "b''"
+[0m13:42:15.693612 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:42:15.693612 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:42:15.693612 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:42:15.693612 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "stock_market_analytics_warehouse", target "dev" invalid: 'schema_directory' is a required property
+
+
+[0m13:42:15.705536 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml> not found
+
+[0m13:42:15.705536 [debug] [MainThread]: Command `dbt debug` failed at 13:42:15.705536 after 0.31 seconds
+[0m13:42:15.705536 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205E9AB9E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205E8A659A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205EBD72930>]}
+[0m13:42:15.705536 [debug] [MainThread]: Flushing usage events
+[0m13:42:20.120616 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:43:01.821046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F1C30A300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F1C01F710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F1C01FBF0>]}
+
+
+============================== 13:43:01.825065 | 9750ef9a-6707-4882-ac13-da32d4212157 ==============================
+[0m13:43:01.825065 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:43:01.825065 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:43:01.839028 [info ] [MainThread]: dbt version: 1.10.19
+[0m13:43:01.839028 [info ] [MainThread]: python version: 3.12.10
+[0m13:43:01.839028 [info ] [MainThread]: python path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Scripts\python.exe
+[0m13:43:01.839028 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:43:01.846023 [info ] [MainThread]: Using profiles dir at C:\Users\steph\.dbt
+[0m13:43:01.846023 [info ] [MainThread]: Using profiles.yml file at C:\Users\steph\.dbt\profiles.yml
+[0m13:43:01.846023 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml
+[0m13:43:01.846023 [info ] [MainThread]: Configuration:
+[0m13:43:01.847392 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:43:01.847392 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:43:01.847392 [info ] [MainThread]: Required dependencies:
+[0m13:43:01.847392 [debug] [MainThread]: Executing "git --help"
+[0m13:43:01.934010 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:43:01.934010 [debug] [MainThread]: STDERR: "b''"
+[0m13:43:01.934010 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:43:01.934010 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:43:01.934010 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:43:01.934010 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  
+  dbt encountered an error while trying to read your profiles.yml file.
+  
+  Profile stock_market_analytics_warehouse in profiles.yml is empty
+  
+
+
+[0m13:43:01.934010 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml> not found
+
+[0m13:43:01.934010 [debug] [MainThread]: Command `dbt debug` failed at 13:43:01.934010 after 0.28 seconds
+[0m13:43:01.934010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F1C60FEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F1C3E6360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F1C9F0D70>]}
+[0m13:43:01.934010 [debug] [MainThread]: Flushing usage events
+[0m13:43:03.128845 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:44:29.685625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B2A7F969F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B2A7F96840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B2A7F968A0>]}
+
+
+============================== 13:44:29.685625 | c9b31269-2966-4f10-b904-03b5171fc01a ==============================
+[0m13:44:29.685625 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:44:29.685625 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:44:29.707839 [info ] [MainThread]: dbt version: 1.10.19
+[0m13:44:29.707839 [info ] [MainThread]: python version: 3.12.10
+[0m13:44:29.707839 [info ] [MainThread]: python path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Scripts\python.exe
+[0m13:44:29.707839 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:44:29.709857 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Syntax error near line 2
+  ------------------------------
+  1  | db
+  2  |   stock_market_analytics_warehouse:
+  3  |   target: dev
+  4  |   outputs:
+  5  |     dev:
+  
+  Raw Error:
+  ------------------------------
+  mapping values are not allowed in this context
+    in "<unicode string>", line 2, column 35
+[0m13:44:29.709857 [debug] [MainThread]: Command `dbt debug` failed at 13:44:29.709857 after 0.16 seconds
+[0m13:44:29.709857 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B2A8004B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B2A80194C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B2A7F96780>]}
+[0m13:44:29.713394 [debug] [MainThread]: Flushing usage events
+[0m13:44:30.771322 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:46:33.282983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010E56BA4C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010E576B4830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010E576B6F90>]}
+
+
+============================== 13:46:33.288299 | 15ba3641-e4c3-4eb8-b33d-905a9260e3c7 ==============================
+[0m13:46:33.288299 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:46:33.288299 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:46:33.288299 [info ] [MainThread]: dbt version: 1.10.19
+[0m13:46:33.288299 [info ] [MainThread]: python version: 3.12.10
+[0m13:46:33.288299 [info ] [MainThread]: python path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Scripts\python.exe
+[0m13:46:33.288299 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:46:33.305374 [info ] [MainThread]: Using profiles dir at C:\Users\steph\.dbt
+[0m13:46:33.305374 [info ] [MainThread]: Using profiles.yml file at C:\Users\steph\.dbt\profiles.yml
+[0m13:46:33.308044 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml
+[0m13:46:33.308044 [info ] [MainThread]: Configuration:
+[0m13:46:33.308044 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:46:33.308044 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:46:33.318476 [info ] [MainThread]: Required dependencies:
+[0m13:46:33.318476 [debug] [MainThread]: Executing "git --help"
+[0m13:46:33.476980 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:46:33.476980 [debug] [MainThread]: STDERR: "b''"
+[0m13:46:33.476980 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:46:33.476980 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:46:33.476980 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:46:33.476980 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'stock_market_analytics_warehouse' does not have a target named 'devdbt'. The valid target names for this profile are:
+   - dev
+   - prod
+
+
+[0m13:46:33.476980 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml> not found
+
+[0m13:46:33.476980 [debug] [MainThread]: Command `dbt debug` failed at 13:46:33.476980 after 0.36 seconds
+[0m13:46:33.476980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010E56F61640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010E56F615B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010E56F63230>]}
+[0m13:46:33.482692 [debug] [MainThread]: Flushing usage events
+[0m13:46:34.778108 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:56:34.293380 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002126CE58500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021269B05910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002126CA32480>]}
+
+
+============================== 13:56:34.298792 | 3abab811-7a59-403a-9b6d-eb8bfb1c1125 ==============================
+[0m13:56:34.298792 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:56:34.299805 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:56:34.314234 [info ] [MainThread]: dbt version: 1.10.19
+[0m13:56:34.314234 [info ] [MainThread]: python version: 3.12.10
+[0m13:56:34.316245 [info ] [MainThread]: python path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Scripts\python.exe
+[0m13:56:34.316245 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:56:34.345229 [info ] [MainThread]: Using profiles dir at C:\Users\steph\.dbt
+[0m13:56:34.345229 [info ] [MainThread]: Using profiles.yml file at C:\Users\steph\.dbt\profiles.yml
+[0m13:56:34.346241 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml
+[0m13:56:34.346241 [info ] [MainThread]: Configuration:
+[0m13:56:34.346241 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:56:34.346241 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:56:34.347244 [info ] [MainThread]: Required dependencies:
+[0m13:56:34.347244 [debug] [MainThread]: Executing "git --help"
+[0m13:56:34.427738 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:56:34.427738 [debug] [MainThread]: STDERR: "b''"
+[0m13:56:34.427738 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:56:34.427738 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:56:34.427738 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:56:34.427738 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "stock_market_analytics_warehouse", target "dev" invalid: 'schema_directory' is a required property
+
+
+[0m13:56:34.427738 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml> not found
+
+[0m13:56:34.433627 [debug] [MainThread]: Command `dbt debug` failed at 13:56:34.427738 after 0.31 seconds
+[0m13:56:34.433627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002126CEEF530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002126D7E7200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002126C38B020>]}
+[0m13:56:34.433627 [debug] [MainThread]: Flushing usage events
+[0m13:56:35.553045 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:57:23.814116 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBBE004E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBBE958B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBBE95BF50>]}
+
+
+============================== 13:57:23.818726 | 4358cf04-d826-4b84-9c09-07afd58cabd5 ==============================
+[0m13:57:23.818726 [info ] [MainThread]: Running with dbt=1.10.19
+[0m13:57:23.818726 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\steph\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:57:23.830990 [info ] [MainThread]: dbt version: 1.10.19
+[0m13:57:23.830990 [info ] [MainThread]: python version: 3.12.10
+[0m13:57:23.830990 [info ] [MainThread]: python path: C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\.venv\Scripts\python.exe
+[0m13:57:23.830990 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:57:23.853990 [info ] [MainThread]: Using profiles dir at C:\Users\steph\.dbt
+[0m13:57:23.853990 [info ] [MainThread]: Using profiles.yml file at C:\Users\steph\.dbt\profiles.yml
+[0m13:57:23.853990 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml
+[0m13:57:23.853990 [info ] [MainThread]: Configuration:
+[0m13:57:23.853990 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:57:23.853990 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:57:23.853990 [info ] [MainThread]: Required dependencies:
+[0m13:57:23.853990 [debug] [MainThread]: Executing "git --help"
+[0m13:57:23.945492 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:57:23.946492 [debug] [MainThread]: STDERR: "b''"
+[0m13:57:23.946492 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:57:23.946492 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:57:23.947506 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:57:23.947506 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "stock_market_analytics_warehouse", target "dev" invalid: 'schema_directory' is a required property
+
+
+[0m13:57:23.947506 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\steph\PycharmProjects\Stock Market Analytics Warehouse\dbt_project.yml> not found
+
+[0m13:57:23.948503 [debug] [MainThread]: Command `dbt debug` failed at 13:57:23.948503 after 0.30 seconds
+[0m13:57:23.949677 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBBE7189E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBBEF8A960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBBEEF75F0>]}
+[0m13:57:23.949677 [debug] [MainThread]: Flushing usage events
+[0m13:57:25.426647 [debug] [MainThread]: An error was encountered while trying to flush usage events
